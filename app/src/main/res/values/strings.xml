@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">كيبورد الاتيفية</string>
+    <string name="ime_service_label">كيبورد الاتيفية</string>
+    <string name="ime_subtype_label">اللغة الاتيفية ولغات مخصصة</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_languages">اللغات</string>
+    <string name="nav_draw">رسم الحرف</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Home & Setup -->
+    <string name="home_subtitle">لوحة مفاتيح متعددة اللغات ورموز Unicode</string>
+    <string name="status_enabled">مُفعّل في أندرويد</string>
+    <string name="status_not_enabled">غير مُفعّل بعد</string>
+    <string name="status_default">الكيبورد الافتراضي</string>
+    <string name="status_not_default">ليس الافتراضي</string>
+    <string name="action_enable_keyboard">تفعيل الكيبورد من الإعدادات</string>
+    <string name="action_select_keyboard">اختيار كيبورد الاتيفية افتراضياً</string>
+    <string name="action_refresh_status">تحديث الحالة</string>
+    <string name="test_area_title">مربع التجربة الفورية</string>
+    <string name="test_area_placeholder">اضغط هنا وجرّب الكتابة بالكيبورد فوراً...</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_clear">مسح</string>
+    <string name="preview_title">معاينة تفاعلية سريعة</string>
+    <string name="copied_to_clipboard">تم النسخ إلى الحافظة</string>
+    <string name="clipboard_empty">الحافظة فارغة</string>
+
+    <!-- Languages Manager -->
+    <string name="languages_title">إدارة اللغات والكيبوردات</string>
+    <string name="languages_subtitle">أنشئ لغاتك المخصصة وعدّل أزرارها بحرية</string>
+    <string name="action_add_language">إضافة لغة/كيبورد جديد</string>
+    <string name="badge_default">أساسي</string>
+    <string name="badge_active">نشط الآن</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_duplicate">استنساخ</string>
+    <string name="action_set_active">تنشيط</string>
+    <string name="action_reset_atifiyah">استعادة الأصل</string>
+    <string name="dialog_new_language">إضافة لغة/كيبورد جديد</string>
+    <string name="dialog_edit_language">تعديل الكيبورد</string>
+    <string name="label_language_name">اسم اللغة</string>
+    <string name="label_short_code">اختصار الزر (مثل AT)</string>
+    <string name="action_add_row">إضافة صف</string>
+    <string name="action_add_key">إضافة زر</string>
+    <string name="action_save">حفظ التغييرات</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="saved_successfully">تم الحفظ وتحديث الكيبورد بنجاح</string>
+    <string name="validation_name_required">يرجى كتابة اسم اللغة أولاً</string>
+    <string name="validation_key_required">يرجى كتابة رمز أو لصق حرف أولاً</string>
+
+    <!-- Drawing Pad -->
+    <string name="draw_title">لوح رسم الحرف</string>
+    <string name="draw_subtitle">ارسم رمزاً ليقترح التطبيق أقرب 5 رموز Unicode</string>
+    <string name="draw_hint">ارسم الحرف أو الرمز بإصبعك هنا</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_analyze">تحليل الرسمة</string>
+    <string name="mode_hybrid">ذكي + بديل محلي</string>
+    <string name="mode_local">محلي بدون إنترنت</string>
+    <string name="source_ai">اقتراح Gemini AI</string>
+    <string name="source_local">مطابقة هندسية محلية</string>
+    <string name="action_add_to_keyboard">إضافة للكيبورد</string>
+    <string name="paste_section_title">لصق رمز خارجي مباشرة</string>
+    <string name="paste_hint">الصق أو اكتب أي رمز Unicode هنا</string>
+    <string name="action_paste_clipboard">لصق</string>
+    <string name="draw_empty_error">ارسم شكلاً على اللوح أولاً قبل التحليل</string>
+    <string name="results_title">أقرب 5 رموز مطابقة</string>
+    <string name="added_key_msg">تمت إضافة الرمز إلى الكيبورد بنجاح</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات والمظهر</string>
+    <string name="settings_subtitle">خصّص مظهر التطبيق وسلوك لوحة المفاتيح</string>
+    <string name="theme_section">المظهر البصري</string>
+    <string name="theme_dark">داكن عصري</string>
+    <string name="theme_light">فاتح أنيق</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="keyboard_behavior_section">سلوك لوحة المفاتيح</string>
+    <string name="setting_haptic">الاهتزاز عند الضغط</string>
+    <string name="setting_sound">صوت النقر الخفيف</string>
+    <string name="setting_preview">معاينة الحرف المنبثقة</string>
+    <string name="setting_key_height">ارتفاع الأزرار</string>
+    <string name="height_compact">مدمج</string>
+    <string name="height_comfortable">مريح</string>
+    <string name="height_tall">كبير</string>
+    <string name="ime_note_title">دعم الخطوط والرموز</string>
+    <string name="ime_note_body">تُعرض أزرار الرموز النادرة بخط النظام لضمان ظهور جميع الرموز العالمية بوضوح دون مربعات فارغة.</string>
+</resources>

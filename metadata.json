@@ -1,0 +1,6 @@
+{
+  "name": "كيبورد الاتيفية",
+  "description": "لوحة مفاتيح أندرويد مخصصة للغة الاتيفية مع إدارة لغات وكيبوردات متعددة ولوح رسم الحرف بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
